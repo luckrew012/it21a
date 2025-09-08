@@ -25,3 +25,40 @@ rl.question("enter your choice (1-3)", choice =>{
 
 })
 }
+function computerFactorial(){
+    console.log("Factorial");
+    r1.question("Enter a number for factorial: ", (num5tr) => {
+
+        let num = parseInt(num5tr,);
+         if(isNaN(num)  || num<0){
+            console.log("Please enter a non-negative integer");
+
+         }else {
+
+            let fact = 1;
+            for( let i = 1; i <= num ; i++){
+                fact *=i;
+            }
+
+            console.log("The factorial of "+num + " is " + fact );
+
+         }
+         backtoMenu();
+    });
+
+}
+
+function backtoMenu(){
+console.log("---------")
+console.log("1. Back to menu")
+console.log("2. Exit ")
+
+r1.question("what would you like to do next? (1-2) :", (backtoMenuChoice) =>{
+    if(backtoMenuChoice ==="1")
+        console.clear();
+    mainMenu();
+
+} else if (backtoMenuChoice === "2"){
+    console.log("exiting program....Goodbye");
+}
+}
