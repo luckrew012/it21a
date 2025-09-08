@@ -14,10 +14,12 @@ console.log ("3. Exit");
 rl.question("enter your choice (1-3)", choice =>{
     if(choice==="1"){
         console.log ("hello there!");
+        backToMenu();
     } else if (choice==="2"){
-        console.log ("factorial!");
+        computerFactorial();
     } else if (choice==="3"){
          console.log ("exit!");
+         rl.close();
     } else{
         console.log("Invalid Choice.Please Try Again");
         mainMenu();
@@ -27,7 +29,7 @@ rl.question("enter your choice (1-3)", choice =>{
 }
 function computerFactorial(){
     console.log("Factorial");
-    r1.question("Enter a number for factorial: ", (num5tr) => {
+    rl.question("Enter a number for factorial: ", (num5tr) => {
 
         let num = parseInt(num5tr,);
          if(isNaN(num)  || num<0){
@@ -43,29 +45,29 @@ function computerFactorial(){
             console.log("The factorial of "+num + " is " + fact );
 
          }
-         backtoMenu();
+         backToMenu();
     });
 
 }
 
-function backtoMenu(){
-console.log("---------")
-console.log("1. Back to menu")
-console.log("2. Exit ")
+function backToMenu(){
+console.log("---------");
+console.log("1. Back to menu");
+console.log("2. Exit ");
 
-r1.question("what would you like to do next? (1-2) :", (backtoMenuChoice) =>{
-    if(backtoMenuChoice ==="1")
+rl.question("what would you like to do next? (1-2) :", (backToMenuChoice) =>{
+    if(backToMenuChoice ==="1"){
         console.clear();
     mainMenu();
 
-} else if (backtoMenuChoice === "2"){
+} else if (backToMenuChoice === "2"){
     console.log("exiting program....Goodbye");
     rl.close();
 } else {
     console.log ("invalid choice. PLease try again");
-    backtoMenu();
-
+    backToMenu();
+}
 })
 
 }
-
+mainMenu();
