@@ -60,5 +60,12 @@ r1.question("what would you like to do next? (1-2) :", (backtoMenuChoice) =>{
 
 } else if (backtoMenuChoice === "2"){
     console.log("exiting program....Goodbye");
+    rl.close();
+} else {
+    console.log ("invalid choice. PLease try again");
+    backtoMenu();
+
+})
+
 }
-}
+
