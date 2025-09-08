@@ -4,7 +4,7 @@ const rl = readline.createInterface({
     input:process.stdin,
     output:process.stdout
 })
-
+function mainMenu(){
 console.log ("factorial Application");
 
 console.log ("1. Say hello");
@@ -20,6 +20,8 @@ rl.question("enter your choice (1-3)", choice =>{
          console.log ("exit!");
     } else{
         console.log("Invalid Choice.Please Try Again");
+        mainMenu();
     }
 
 })
+}
