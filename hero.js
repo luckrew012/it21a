@@ -14,7 +14,14 @@ class Hero{
     }
 }
 
-const hero = new Hero("Thorsin",100,10);
+class Warrior extends Hero{
 
-hero.getHealth();
-console.log(hero.getHealth());
+useAbility(){
+    console.log(`${this.name} uses power Strike`);
+}
+
+}
+
+const warrior = new Warrior("Thorin",100,10);
+
+warrior.useAbility()
