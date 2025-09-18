@@ -12,6 +12,11 @@ class Hero{
     getHealth(){
         return this.#health;
     }
+    getStats(){
+        console.log("Name:" + this.name)
+        console.log("Health:" + this.#health)
+        console.log("Attack:" + this.attack)
+    }
 }
 
 class Warrior extends Hero{
@@ -23,6 +28,7 @@ useAbility(){
 }
 
 class Mage extends Hero{
+
     constructor(name,health,attack,mana){
     super(name,health,attack);
     this.mana = mana;
@@ -32,10 +38,21 @@ class Mage extends Hero{
         console.log(`${this.name} cast Fireball`)
     }
 }
+function performAbility(hero){
+    console.log("n/");
+    hero.useAbility();
+}
 
-const warrior = new Warrior("Thorin",100,10);
 
-warrior.useAbility();
 
-const mage = new Mage("gandal",80,8,50)
-mage.useAbility();
+const Thorin = new Warrior("Thorin",100,10);
+
+Thorin.useAbility();
+Thorin.getStats();
+
+const gandal = new Mage("gandal",80,8,50)
+gandal.useAbility();
+gandal.getStats();
+
+performAbility(Thorin);
+performAbility(gandal);
