@@ -27,14 +27,14 @@ class Hero{
         console.log("/n");
         console.log("Name:" + this.name);
         console.log("Health:" + this.#health);
-        console.log("Attack:" + this.attack)
+        console.log("Attack:" + this.attack);
     }
     addItem(item){
         this.Items.push(item);
     }
 
     totalAttack(){
-        return this.attack + this.Items.reduce((sum,i)=>sum+i.bunosAttack,0);
+        return this.attack + this.Items.reduce((sum,i)=>sum + i.bunosAttack,0);
     }
 }
 
@@ -72,15 +72,16 @@ function performAbility(hero){
     hero.useAbility();
 }
 
-const sword = new Item("Sword", 5);
+const sword = new Item("Sword",5);
 const staff = new Item("staff", 3);
 
 const Thorin = new Warrior("Thorin",100,10);
 
 //Thorin.useAbility();
 //Thorin.getStats();
-//Thorin.getAttack();
+
 Thorin.getName();
+Thorin.getAttack();
 Thorin.addItem(sword);
 console.log(Thorin.totalAttack());
 Thorin.addItem(sword);
@@ -90,9 +91,9 @@ console.log(Thorin.totalAttack());
 Thorin.addItem(sword);
 console.log(Thorin.totalAttack());
 
-const gandal = new Mage("gandal",80,8,50)
-gandal.useAbility();
-gandal.getStats();
+//const gandal = new Mage("gandal",80,8,50)
+//gandal.useAbility();
+//gandal.getStats();
 
-performAbility(Thorin);
-performAbility(gandal);
+//performAbility(Thorin);
+//performAbility(gandal);
