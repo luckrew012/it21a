@@ -60,7 +60,7 @@ class radarChart{
     async fetchData(){
         try{
             const response = await fetch(this.dataUrl);
-            if(!response.ok) throw new Error(`Failde to load data: ${response.statusText}`);
+            if(!response.ok) throw new Error(`Failed to load data: ${response.statusText}`);
 
             const data = await response.json();
             return data;
